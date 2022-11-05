@@ -27,11 +27,13 @@ Install the latest TDM-GCC compiler inside the directory of Dev-C++ , for me it 
 Install the newest TDM-GCC compiler in  Bloodshed DEV C++  by navigating to `Tools --> Compiler Options --> Select + Add compiler set by folder`
 like the following picture shows:
 
-![](img/add-tdm-gcc.png "")
+
+![Adding TDM GCC in Dev-C++ IDE](https://github.com/illumine/raw-cloner/blob/main/img/add-tdm-gcc.png)
+
 
 Restart the  Bloodshed DEV C++ for changes to take effect, create a new project 
 
-![](img/new-project.png "")
+![Adding the new project with the C compiler](https://github.com/illumine/raw-cloner/blob/main/img/new-project.png)
 
 and add [the source files to it](src/)
 
