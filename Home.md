@@ -1,6 +1,6 @@
 Welcome to the raw-cloner wiki!
 
-[Project Sources README](https://github.com/illumine/raw-cloner/blob/main/README.md)
+[How to Build](https://github.com/illumine/raw-cloner/wiki/How-To-Build)
 
 [Functional Specifications and Requirements](https://github.com/illumine/raw-cloner/wiki/Functional-Requirements)
 
